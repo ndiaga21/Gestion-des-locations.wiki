@@ -1,2 +1,1 @@
-le probléme de l'habitat est l'une des plus grandes difficultés...
-Diagramme SWOT
+yy
