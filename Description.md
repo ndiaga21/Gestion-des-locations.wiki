@@ -7,7 +7,7 @@ En première lieu, pour que les propriétaire (maison, appartement, chambre) pro
  -Vos coordonnées (Nom*, Téléphone*, adresse, Fax, civilité, Prénom).<br/>
 -Description du bien : catégories (maison, appartements, chambre) *, surface*.<br/>
 -localisation du bien :(N° de rue, Nom du rue*, quartier, code Postale*).<br/>
--Photos du (choisissez un photos très clair et net). <br/>
+-Photos du (choisissez un photos ![Analyse swot](A:\projet web)très clair et net). <br/>
 _si la catégorie est un appartement ou une chambre : ils doivent préciser son emplacement c’est-à-dire ils se trouvent dans le Rez de chaussé ou bien dans le R+(1,2…).<br/>
                                                 ## JE CHERCHE UNE LOCATION :## <br/>
  Les locataires commencent en remplissant ce formulaire dans lequel ils peuvent spécifier leurs critères principaux : <br/>
@@ -18,3 +18,4 @@ _si la catégorie est un appartement ou une chambre : ils doivent préciser son 
 1. Sa demande est transmise aux propriétaires concernés<br/>
 1. les propriétaires contactent les locataires qu’ils sélectionnent<br/>
 1. Propriétaires et locataires louent sans frais d’agence. <br/>
+![Analyse swot](A:\projet web)
