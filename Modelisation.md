@@ -1,2 +1,2 @@
 cas d'utilisation...
-Diagramme des classes (UML ou MERISE)
+![cas_d'utilisation](https://github.com/ndiaga21/Gestion-des-locations/blob/master/Cas_utilisation.PNG)
