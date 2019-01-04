@@ -1,6 +1,6 @@
 La responsabilité du Banlieue_location ne saurait être engagée, directement ou indirectement, dans les futures relations entre les propriétaires et les locataires.<br/>
-Il permet de trouver rapidement une location de maison, appartement, chambre, et mettre en contact entre les locataires<br/> el les propriétaires, ce qui évite aux locataires et aux propriétaires de payer des frais d’agences immobilières.<br/>
-                                              # FONCTIONNEMENT :# <br/>
+Il permet de trouver rapidement une location de maison, appartement, chambre, et mettre en contact entre les locataires<br/> el les propriétaires, ce qui évite aux locataires et aux propriétaires de payer des frais d’agences immobilières.<br/>                                        
+                                            # FONCTIONNEMENT :# <br/>
                                            ##  JE PROPOSE UNE LOCATION :## <br/>
 En première lieu, pour que les propriétaire (maison, appartement, chambre) propose une location dans notre site,<br/>
  ils doivent s’inscrire sur notre site en respectant les critères suivants : 
