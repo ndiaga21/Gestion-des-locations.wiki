@@ -18,3 +18,4 @@ si la catégorie est un appartement ou une chambre : ils doivent préciser son e
 1. Sa demande est transmise aux propriétaires concernés<br/>
 1. les propriétaires contactent les locataires qu’ils sélectionnent<br/>
 1. Propriétaires et locataires louent sans frais d’agence. <br/>
+![Analyse_SWOT](https://github.com/ndiaga21/Gestion-des-locations/blob/master/Diagramme_Swot.PNG)
