@@ -14,7 +14,7 @@ _si la catégorie est un appartement ou une chambre : ils doivent préciser son 
  _vos coordonnées : (Nom *, Prénom*, Numéro de Téléphone *).<br/>
 -Description du bien : catégories (maison, appartements, chambre) *, surface*.<br/>
                                ##  ROLE et OBJECTIFS DU SITE (COURTAGE) :## <br/>
-1. 1)Le locataire décrit sa location idéale en quelques clics<br/>
-1. 2)Sa demande est transmise aux propriétaires concernés<br/>
-1. 3)les propriétaires contactent les locataires qu’ils sélectionnent<br/>
-1. 4)Propriétaires et locataires louent sans frais d’agence. <br/>
+1. Le locataire décrit sa location idéale en quelques clics<br/>
+1. Sa demande est transmise aux propriétaires concernés<br/>
+1. les propriétaires contactent les locataires qu’ils sélectionnent<br/>
+1. Propriétaires et locataires louent sans frais d’agence. <br/>
